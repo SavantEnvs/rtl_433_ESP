@@ -1,0 +1,7 @@
+project: savantenvs/rtl_433_ESP
+target: fuzz_fsk_pulses
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_fsk_pulses
+    libfuzzer: true
+    timeout: 5
